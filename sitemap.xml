@@ -1060,50 +1060,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/hungary/"/>
   </url>
   <url>
-    <loc>https://coeff.app/zebricek/chorvatsko/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/chorvatsko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/croatia/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/hirvatistan/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/chorwacja/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/croatia/"/>
-  </url>
-  <url>
-    <loc>https://coeff.app/ranking/croatia/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/chorvatsko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/croatia/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/hirvatistan/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/chorwacja/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/croatia/"/>
-  </url>
-  <url>
-    <loc>https://coeff.app/siralama/hirvatistan/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/chorvatsko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/croatia/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/hirvatistan/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/chorwacja/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/croatia/"/>
-  </url>
-  <url>
-    <loc>https://coeff.app/ranking-krajowy/chorwacja/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/chorvatsko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/croatia/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/hirvatistan/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/chorwacja/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/croatia/"/>
-  </url>
-  <url>
     <loc>https://coeff.app/zebricek/skotsko/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
@@ -1146,6 +1102,50 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/iskocya/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/szkocja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/scotland/"/>
+  </url>
+  <url>
+    <loc>https://coeff.app/zebricek/chorvatsko/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/chorvatsko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/croatia/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/hirvatistan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/chorwacja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/croatia/"/>
+  </url>
+  <url>
+    <loc>https://coeff.app/ranking/croatia/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/chorvatsko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/croatia/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/hirvatistan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/chorwacja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/croatia/"/>
+  </url>
+  <url>
+    <loc>https://coeff.app/siralama/hirvatistan/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/chorvatsko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/croatia/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/hirvatistan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/chorwacja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/croatia/"/>
+  </url>
+  <url>
+    <loc>https://coeff.app/ranking-krajowy/chorwacja/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/chorvatsko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/croatia/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/hirvatistan/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/chorwacja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/croatia/"/>
   </url>
   <url>
     <loc>https://coeff.app/zebricek/svedsko/</loc>
@@ -1984,50 +1984,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/liechtenstein/"/>
   </url>
   <url>
-    <loc>https://coeff.app/zebricek/moldavsko/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/moldavsko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/moldova/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/moldova/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/moldawia/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/moldova/"/>
-  </url>
-  <url>
-    <loc>https://coeff.app/ranking/moldova/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/moldavsko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/moldova/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/moldova/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/moldawia/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/moldova/"/>
-  </url>
-  <url>
-    <loc>https://coeff.app/siralama/moldova/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/moldavsko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/moldova/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/moldova/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/moldawia/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/moldova/"/>
-  </url>
-  <url>
-    <loc>https://coeff.app/ranking-krajowy/moldawia/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/moldavsko/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/moldova/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/moldova/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/moldawia/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/moldova/"/>
-  </url>
-  <url>
     <loc>https://coeff.app/zebricek/albanie/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
@@ -2070,6 +2026,50 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/arnavutluk/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/albania/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/albania/"/>
+  </url>
+  <url>
+    <loc>https://coeff.app/zebricek/moldavsko/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/moldavsko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/moldova/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/moldova/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/moldawia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/moldova/"/>
+  </url>
+  <url>
+    <loc>https://coeff.app/ranking/moldova/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/moldavsko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/moldova/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/moldova/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/moldawia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/moldova/"/>
+  </url>
+  <url>
+    <loc>https://coeff.app/siralama/moldova/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/moldavsko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/moldova/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/moldova/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/moldawia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/moldova/"/>
+  </url>
+  <url>
+    <loc>https://coeff.app/ranking-krajowy/moldawia/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://coeff.app/zebricek/moldavsko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://coeff.app/ranking/moldova/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://coeff.app/siralama/moldova/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://coeff.app/ranking-krajowy/moldawia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://coeff.app/ranking/moldova/"/>
   </url>
   <url>
     <loc>https://coeff.app/zebricek/faerske-ostrovy/</loc>
